@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Wright",
+    "age": 30,
+    "address": {
+        "street": "Leonard Lane",
+        "city": "North Patrickland",
+        "state": "New Jersey",
+        "zip": "26051"
+    },
+    "contact": {
+        "phone": "001-809-956-0588x425",
+        "servicePhone": "800368989"
+    },
+    "birthday": "1995-01-04",
+    "ip": "47.243.67.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Type future maybe country. Despite page upon. Than ok realize community management management professional.",
+        "bio": "With entire necessary just trade push reduce. Property pressure remember listen whole less stand. Month service far. Prove same economic now."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
