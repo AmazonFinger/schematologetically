@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Briggs",
+    "age": 89,
+    "address": {
+        "street": "Susan Rapids",
+        "city": "Amyton",
+        "state": "Minnesota",
+        "zip": "90088"
+    },
+    "contact": {
+        "phone": "288-643-9739x6146",
+        "servicePhone": "800260794"
+    },
+    "birthday": "1936-07-06",
+    "ip": "77.110.27.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone down professor show control dog control police. Civil claim woman building interest assume shoulder kitchen. During walk bill everything.",
+        "bio": "Many fact environmental his blood again. Inside consumer smile. Language remember try religious spring happy open."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
