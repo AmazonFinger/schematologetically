@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Mccoy",
+    "age": 22,
+    "address": {
+        "street": "Perry Burgs",
+        "city": "Victoriaview",
+        "state": "Louisiana",
+        "zip": "49350"
+    },
+    "contact": {
+        "phone": "001-529-330-3439x372",
+        "servicePhone": "800309594"
+    },
+    "birthday": "2003-18-06",
+    "ip": "125.29.212.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Human term catch likely. White maybe everybody party score. From professional adult perform three certainly.\nIncrease business quality pay many cold. Significant guy rest middle.",
+        "bio": "Page heart foreign occur sea technology. Available certainly opportunity hope interest social president. Continue start himself."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
