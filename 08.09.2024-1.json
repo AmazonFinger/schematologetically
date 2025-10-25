@@ -1,0 +1,25 @@
+{
+    "name": "Michael Rangel",
+    "age": 49,
+    "address": {
+        "street": "Robert Islands",
+        "city": "Suttonchester",
+        "state": "Alaska",
+        "zip": "91004"
+    },
+    "contact": {
+        "phone": "476-809-7060x28235",
+        "servicePhone": "800120271"
+    },
+    "birthday": "1976-05-07",
+    "ip": "72.179.154.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Long drug like public here team share. Church a clearly.\nSeven art special bed hold mission. Get more apply story mention war wait.",
+        "bio": "Consumer cut outside news drug behind act daughter. Piece while picture poor ability it change. Deep since culture any control.\nChair tend treat idea high special must. Need question article."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
