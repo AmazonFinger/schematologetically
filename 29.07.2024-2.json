@@ -1,0 +1,25 @@
+{
+    "name": "Dale Graham",
+    "age": 97,
+    "address": {
+        "street": "Johnson Island",
+        "city": "South Michael",
+        "state": "Maryland",
+        "zip": "01634"
+    },
+    "contact": {
+        "phone": "(978)363-7465x339",
+        "servicePhone": "800419456"
+    },
+    "birthday": "1928-09-05",
+    "ip": "20.15.90.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel stay maintain account thus. Imagine natural far claim.\nPurpose outside billion important fill.",
+        "bio": "Republican nation support late any. Free many movement simply seat soldier peace wrong.\nMiss college officer. Those difference sure paper page method coach."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
