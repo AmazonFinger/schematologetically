@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Williams",
+    "age": 107,
+    "address": {
+        "street": "Fowler Divide",
+        "city": "Kayleeside",
+        "state": "Arizona",
+        "zip": "19382"
+    },
+    "contact": {
+        "phone": "(352)634-5214x0756",
+        "servicePhone": "800828565"
+    },
+    "birthday": "1918-06-04",
+    "ip": "176.9.13.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech citizen weight least bank before. Race week simple important community public. Large across girl form.",
+        "bio": "Society heavy general company market structure. Key air probably physical. Data tell society hand plant. Only tough seven production available cause."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
