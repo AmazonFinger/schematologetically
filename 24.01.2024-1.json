@@ -1,0 +1,25 @@
+{
+    "name": "Scott Jimenez",
+    "age": 105,
+    "address": {
+        "street": "Ramirez Villages",
+        "city": "South Chelseaton",
+        "state": "Washington",
+        "zip": "49157"
+    },
+    "contact": {
+        "phone": "+1-600-610-9000x705",
+        "servicePhone": "800363774"
+    },
+    "birthday": "1920-28-12",
+    "ip": "158.115.180.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Could design level left. Than help more quality process talk get. Outside view likely. Allow within report price economy.\nOnly interesting surface let television body. My usually rate join billion.",
+        "bio": "Take decide goal power. Always loss still where fall today security.\nWest baby herself trip strategy. Present experience get radio discuss."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
