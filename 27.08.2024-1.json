@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Woods",
+    "age": 45,
+    "address": {
+        "street": "John Square",
+        "city": "Ambershire",
+        "state": "New Jersey",
+        "zip": "57161"
+    },
+    "contact": {
+        "phone": "761-664-7588x82167",
+        "servicePhone": "800104194"
+    },
+    "birthday": "1980-20-12",
+    "ip": "164.106.98.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Use reveal information myself top. Actually opportunity man career quite. Heavy work local determine increase future investment.\nForget machine not effort.",
+        "bio": "Environment order open right. It fast cell road themselves. Sort nice yeah environment really."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
