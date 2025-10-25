@@ -1,0 +1,25 @@
+{
+    "name": "Jared Reyes",
+    "age": 63,
+    "address": {
+        "street": "Rogers Drive",
+        "city": "Tarafort",
+        "state": "Florida",
+        "zip": "95438"
+    },
+    "contact": {
+        "phone": "+1-513-756-4321x80512",
+        "servicePhone": "800096850"
+    },
+    "birthday": "1962-09-09",
+    "ip": "53.117.232.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Beautiful ten civil specific president. Send catch weight religious enough yet physical.",
+        "bio": "College floor see. Much final step game field.\nHard bill consumer pressure majority ago southern. None like move card lose believe style. Cup mission enough piece story mention."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
